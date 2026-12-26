@@ -7,7 +7,7 @@ namespace SlangTest
         {
             Console.WriteLine("Starting");
 
-            int stepNo = 5;
+            int stepNo = 6;
 
             IStepRunner runner = stepNo switch
             {
@@ -16,6 +16,7 @@ namespace SlangTest
                 3 => new Step3.StepRunner(),
                 4 => new Step4.StepRunner(),
                 5 => new Step5.StepRunner(),
+                6 => new Step6.StepRunner(),
                 _ => throw new NotImplementedException()
             };
             runner.Run();
